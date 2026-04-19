@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(node -e \"const b = require\\('node-bacnet'\\); console.log\\(Object.keys\\(b\\)\\); console.log\\(typeof b.enum\\); console.log\\(Object.keys\\(b.enum || {}\\)\\);\")",
+      "Bash(node -e \"const b = require\\('node-bacnet'\\); console.log\\('ObjectTypes:', b.enum.ObjectTypes\\); console.log\\('PropertyIdentifiers sample:', b.enum.PropertyIdentifiers ? 'exists' : 'undefined'\\); console.log\\(Object.keys\\(b.enum\\).filter\\(k => k.includes\\('Object'\\) || k.includes\\('Property'\\)\\)\\)\")",
+      "Bash(node -e \"const b = require\\('node-bacnet'\\); console.log\\('ObjectType keys:', Object.keys\\(b.enum.ObjectType\\).slice\\(0, 10\\)\\); console.log\\('ANALOG_VALUE:', b.enum.ObjectType.ANALOG_VALUE\\); console.log\\('PropertyIdentifier keys sample:', Object.keys\\(b.enum.PropertyIdentifier\\).slice\\(0, 10\\)\\); console.log\\('PRESENT_VALUE:', b.enum.PropertyIdentifier.PRESENT_VALUE\\);\")",
+      "Bash(node -e \"const b = require\\('node-bacnet'\\); console.log\\('type of b:', typeof b\\); console.log\\('type of b._:', typeof b._\\); console.log\\('is function:', typeof b === 'function'\\); const inst = new b._\\({apduTimeout: 1000}\\); inst.close\\(\\); console.log\\('constructor works via b._'\\);\")",
+      "Bash(ping -n 2 192.168.1.108)",
+      "Bash(ipconfig)",
+      "Bash(node -e \"const knx = require\\('knx'\\); console.log\\(Object.keys\\(knx\\)\\);\")",
+      "Bash(node -e \"const os = require\\('os'\\); const i = os.networkInterfaces\\(\\); Object.entries\\(i\\).forEach\\(\\([name, addrs]\\) => addrs.filter\\(a => a.family==='IPv4'\\).forEach\\(a => console.log\\(name, '->', a.address\\)\\)\\);\")",
+      "Bash(netstat -ano)",
+      "Bash(tasklist /FI \"PID eq 39764\")",
+      "Bash(tasklist)",
+      "Bash(node -e ' *)"
+    ]
+  }
+}
